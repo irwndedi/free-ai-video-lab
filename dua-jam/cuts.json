@@ -1,0 +1,74 @@
+[
+  {
+    "file": "a3",
+    "start": 6.24,
+    "frames": 65,
+    "speed": 0.96,
+    "cy": 0.5,
+    "vf": "eq=contrast=1.04:saturation=0.83:gamma=1.09,colorbalance=rs=-0.009:gs=0.018:bs=0.035:rm=-0.04:bm=0.035:rh=0.04:bh=-0.065"
+  },
+  {
+    "file": "c20",
+    "start": 1.43,
+    "frames": 34,
+    "speed": 0.64,
+    "cy": 0.171,
+    "vf": "eq=contrast=1.04:saturation=0.83:gamma=1.09,colorbalance=rs=-0.009:gs=0.018:bs=0.035:rm=-0.04:bm=0.035:rh=0.04:bh=-0.065"
+  },
+  {
+    "file": "c102",
+    "start": 0.28,
+    "frames": 75,
+    "speed": 0.801,
+    "cy": 0.5,
+    "vf": "eq=contrast=1.045:saturation=0.84:brightness=-0.024,colorbalance=rs=-0.02:gs=0.015:bs=0.033:rh=0.037:bh=-0.028"
+  },
+  {
+    "file": "b122",
+    "start": 0.41,
+    "frames": 54,
+    "speed": 0.96,
+    "cy": 0.5,
+    "vf": "eq=contrast=1.08:saturation=0.87:brightness=-0.025,colorbalance=rs=-0.028:gs=0.01:bs=0.03:rh=0.062:gh=0.005:bh=-0.075"
+  },
+  {
+    "file": "b38",
+    "start": 1.86,
+    "frames": 49,
+    "speed": 0.8,
+    "cy": 0.54,
+    "vf": "eq=contrast=1.08:saturation=0.87:brightness=-0.025,colorbalance=rs=-0.028:gs=0.01:bs=0.03:rh=0.062:gh=0.005:bh=-0.075"
+  },
+  {
+    "file": "c134",
+    "start": 0.2,
+    "frames": 102,
+    "speed": 1.0,
+    "cy": 0.5,
+    "vf": "eq=contrast=1.08:saturation=0.87:brightness=-0.025,colorbalance=rs=-0.028:gs=0.01:bs=0.03:rh=0.062:gh=0.005:bh=-0.075"
+  },
+  {
+    "file": "c20",
+    "start": 5.35,
+    "frames": 72,
+    "speed": 0.8,
+    "cy": 0.17,
+    "vf": "eq=contrast=1.04:saturation=0.83:gamma=1.09,colorbalance=rs=-0.009:gs=0.018:bs=0.035:rm=-0.04:bm=0.035:rh=0.04:bh=-0.065"
+  },
+  {
+    "file": "c28",
+    "start": 0.69,
+    "frames": 112,
+    "speed": 0.96,
+    "cy": 0.5,
+    "vf": "eq=contrast=0.98:saturation=0.86:brightness=0.024:gamma=1.06,colorbalance=rs=0.028:gs=0.008:bs=0.006:rm=0.062:gm=0.012:bm=-0.04:rh=0.079:gh=0.02:bh=-0.079,noise=alls=7:allf=t+u"
+  },
+  {
+    "file": "a24",
+    "start": 0.32,
+    "frames": 61,
+    "speed": 0.8,
+    "cy": 0.5,
+    "vf": "eq=contrast=0.99:saturation=0.76,colorbalance=rs=-0.02:gs=0.015:bs=0.027"
+  }
+]

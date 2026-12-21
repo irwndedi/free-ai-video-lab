@@ -1,0 +1,21 @@
+start / Google Gemini TTS / id-id-podcaster-1
+Natural Indonesian storyteller. Close voice, soft, as if talking quietly on a rainy night. No announcer tone.
+Jam sebelas malam. Bu Nisa baru pulang dari pabrik.
+A little playful surprise. Conversational Jakarta Indonesian.
+Dari ujung gang, dia kira di rumahnya ada hajatan.
+In one breath, amused and warm. Emphasize semua.
+Lampu ruang tamu, dapur, sampai kamar mandi... nyala semua.
+
+mom / Google Gemini TTS / Kore
+Natural Indonesian mother age 34, speaking to her small child on the doorstep. Tired but tender, suppressing a laugh. Gentle curious question, never scolding. Speak normally.
+Dek, Ibu kan cuma minta nyalain lampu teras. Kok semuanya nyala?
+
+kid / Google Gemini TTS / Leda
+A small sleepy Indonesian child, soft high voice, matter of fact and a little shy. Realistic short conversational sentence.
+Aku nggak tahu saklarnya yang mana, Bu.
+Quietly worried that Mum might walk home in the dark. Indonesian child, gentle intimate tone. No acting flourish.
+Takut Ibu pulang gelap-gelapan.
+
+end / Google Gemini TTS / id-id-podcaster-1
+Very close Indonesian storyteller. Soft, grateful warm smile. No announcer delivery. Let the last word rest.
+Buat kamu yang baru pulang kerja... selamat sampai di rumah.

@@ -1,0 +1,27 @@
+Three.js Assets • original source pages
+
+armchair.glb
+https://threejsassets.com/assets/armchair
+
+bush-round-01.glb
+https://threejsassets.com/assets/bush-round-01
+
+coconut-palm.glb
+https://threejsassets.com/assets/coconut-palm
+
+lineside-shrub.glb
+https://threejsassets.com/assets/lineside-shrub
+
+potted-plant.glb
+https://threejsassets.com/assets/potted-plant
+
+sedan-01.glb
+https://threejsassets.com/assets/sedan-01
+
+streetlamp-01.glb
+https://threejsassets.com/assets/streetlamp-01
+
+tree-oak-01.glb
+https://threejsassets.com/assets/tree-oak-01
+
+Original GLB files are not bundled. Their creators retain rights.
